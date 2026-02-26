@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aveti Chaithragna | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="nav">
+        <img src="navlogo.png" alt="Logo" class="navimg">
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    
+    <section class="hero">
+    <img src="heroimg.png" alt="Profile Image" class="heroimg">
+    <div>
+        <h1 class="heading">Welcome to My Portfolio</h1>
+        <p class="heading">This is Aveti Chaithragna</p>
+        <p class="text">
+            I am a Full Stack Developer passionate about building scalable and efficient web applications.
+        </p>
+        <button class="hero-btn">Get in Touch</button>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/aveti-chaithragna-5069372ba" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Chaithragna12" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="section about-section">
+    <h2>About Me</h2>
+
+    <div class="about-content">
+        <p>
+            I am a passionate <span class="highlight">Full Stack Developer</span> 
+            with strong expertise in JavaScript, Node.js, Express, MongoDB, and React. 
+            I focus on building scalable, maintainable, and high-performance applications 
+            following clean architecture principles.
+        </p>
+
+        <p>
+            On the backend, I design secure REST APIs, implement authentication systems, 
+            optimize databases, and structure applications using layered architecture patterns. 
+            I enjoy solving complex logic problems and writing efficient, readable code.
+        </p>
+
+        <p>
+            On the frontend, I build responsive and interactive user interfaces 
+            using modern UI/UX practices, ensuring smooth experiences across devices. 
+            I pay close attention to performance, accessibility, and clean component structure.
+        </p>
+
+        <p>
+            I continuously improve my skills by building real-world projects 
+            and exploring new technologies. My goal is to create impactful 
+            digital solutions that are technically robust and user-friendly.
+        </p>
+    </div>
+</section>
+
+ 
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="cards">
+            <div class="card">JavaScript</div>
+            <div class="card">Node.js</div>
+            <div class="card">Express.js</div>
+            <div class="card">MongoDB</div>
+            <div class="card">React.js</div>
+            <div class="card">HTML & CSS</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Mentoring Platform</h3>
+                <p>Platform connecting students with industry mentors with booking and chat features.</p>
+            </div>
+            <div class="card">
+                <h3>Online Marketplace</h3>
+                <p>Full-stack marketplace with authentication and product management.</p>
+            </div>
+            <div class="card">
+                <h3>Library Management System</h3>
+                <p>Backend system with authentication and borrowing logic using PostgreSQL.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Aveti Chaithragna | All Rights Reserved</p>
+    </footer>
+    <!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+    const scrollBtn = document.getElementById("scrollTopBtn");
+
+    window.onscroll = function () {
+        if (document.documentElement.scrollTop > 300) {
+            scrollBtn.style.display = "flex";
+        } else {
+            scrollBtn.style.display = "none";
+        }
+    };
+
+    scrollBtn.onclick = function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+</script>
+
+</body>
+</html>
